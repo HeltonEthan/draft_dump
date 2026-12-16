@@ -1,10 +1,5 @@
 Hero strength, Ascendant and up
-Points of win chance, for equally good players who have mastered their heroes (dldraft hero shows the games).
-  strength    in a vacuum: next to teammates and opponents who could be any heroes, all alike; as of 2026-12-16
-  7 days      how much it rose or fell over the last 7 days; mostly within noise, dldraft hero shows the range
-  teammates   what the heroes it really played with this patch added to it, on average
-  opponents   the same for the heroes it really played against
-  as played   all three: what it was worth in its real matches
+Points of win chance, for equally good players
 
      hero               strength   7 days  teammates  opponents  as played  picked  banned     Sentinel  Ritualist     Oracle
   1  Dynamo           +7.1 ±1.4     +0.1       +0.9       +0.7       +8.7     25%     13%         +5.7       +7.0       +7.0
