@@ -1,5 +1,5 @@
 Overview:
-KEEP IN MIND: This isn't by any means a fully technical detail of the model and numbers, just a general explanation of it and its results I wrote because you replied so fast :D.
+KEEP IN MIND: This isn't by any means a fully technical detail of the model and numbers, just a general explanation of it and its results
 These numbers and results all come from my statistical model of deadlock drafts, fitted on 594,192 ranked matches from the current patch (Nov 30 to Dec 16) and read at asc+. It measures how much every character, pair of teammates and each pair of matchups change the chance of winning. In 585 high elo scrims and tourney games, the draft edge the model predicted results at the same size it states.
 
 The model goes through every available ranked game this patch and is designed to separate how much each win came from the players and how much from the characters. That covers every character on its own, every pair of teammates, and every character against one another. A character who is worth +5 points turns an even 50/50 game into a 55/45 game.
