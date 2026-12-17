@@ -42,4 +42,4 @@ Dec 9th on the DNS #68 NA finals YFP upset C9 breaking their streak, interesting
   Note:
   The project is in a separate repo, its private. There are more tools that the project has that are not showcased here, like a drafting tool that uses the same algorithms as chess engines to play a draft each pick/ban at a time. Testing was extremely rigorous and is what my computer spent most of the time doing (mid desktop so not that much compute rip) :D
 
-  Also, predictions based on aggregated win rates alone suck (some like 53% accuracy), and a model built around just aggregated win rate stats and aggregated win rate pairwise data was meh (capped at about 55% accuracy versus the every match model sitting at 62.4%)
+  Also, predictions based on aggregated win rates alone suck (some like 53% accuracy), and a model built around just aggregated win rate stats and aggregated win rate pairwise data was meh (capped at about 55% accuracy versus the every match model sitting at 62.4%), and guessing was no shit... ~50% accuracy
