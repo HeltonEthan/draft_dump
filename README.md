@@ -38,3 +38,6 @@ Dec 9th on the DNS #68 NA finals YFP upset C9 breaking their streak, interesting
 
   Another Interesting fact (VERY INTERESTING):
   HERO SYNERGIES DO NOT CHANGE WITH RANK (Observed synergies in brick ~= observed synergies asc+), WHEREAS HERO STRENGTH AND COUNTERS DO!! I suspect hero synergies have much MUCH less to do with specific abilities or playstyle and more so to do with how a character inherently influences game state, I believe this to also be the largest influencing factor of counters as well (*for the most part*, see look at paradox.png for funny graph)
+
+  Note:
+  The project is in a separate repo, its private. There are more tools that the project has that are not showcased here, like a drafting tool that uses the same algorithms as chess engines to play a draft each pick/ban at a time. Testing was extremely rigorous and is what my computer spent most of the time doing (mid desktop so not that much compute rip) :D
