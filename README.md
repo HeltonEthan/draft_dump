@@ -28,7 +28,7 @@ Limits to consider:
 - it only knows averages, not your players. It assumes everyone has mastered every hero. Someone's best character can be worth more to them than the average says.
 - Finished drafts only in pro games (limited ban data, and no set draft in ranked)
 - Pairs only. Looked for any signs of higher order interactions, found none, but cannot rule out small ones.
-- One stuff in the repo for THIS PATCH (Nov 30 to Dec 16)
+- Only stuff in the repo for THIS PATCH (Nov 30 to Dec 16)
 
 Maybe you'll find this interesting!
 Dec 9th on the DNS #68 NA finals YFP upset C9 breaking their streak, interestingly, the model rates YFP's draft as having a 70% edge match 1 and 72% edge match 2, the largest edge seen out of all 585 organized matches, and the largest edge I've ever seen the model give in a DNS game in any patch!!
