@@ -22,7 +22,7 @@ Bottom: against each enemy. Points for the hero beyond both strengths, above zer
 Shaded band: the 90% range. Where it crosses zero the model cant tell the effect from nothing.
 
 Limits to consider:
-- This has been a WIP for about a month, and is by no means the final model, just one I thought was significantly compelling enough to show the results of
+- This has been a WIP for about a month, and is by no means the final model, just one I thought was compelling enough to show the results of
 - Thin data at the top
 - Edges might be a little too large in top ranked games, have made efforts to fix this, and have made significant progress, however I still think its a little large and its still a WIP area
 - it only knows averages, not your players. It assumes everyone has mastered every hero. Someone's best character can be worth more to them than the average says.
