@@ -58,7 +58,8 @@ Match 1:
 
 Match 2:
 
-<img width="440" height="391" alt="image" src="https://github.com/user-attachments/assets/4d84d23f-c368-4297-b8f3-e3d516952f3d" />
+<img width="450" height="348" alt="image" src="https://github.com/user-attachments/assets/9be83110-79da-49f9-81dc-e696e02c1918" />
+
 
   Another Interesting fact:
   
