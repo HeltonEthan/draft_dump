@@ -32,6 +32,11 @@ Bottom: against each enemy. Points for the hero beyond both strengths, above zer
 Shaded band: the 90% range. Where it crosses zero the model cant tell the effect from nothing.
 
 
+The roles folder:
+
+This folder has 3 network graphs called enemy, teammates_&_enemies, and teammates.png. These are similarity networks between character interactions. The similarity networks ultimately led to finding low rank decompositions of the hero interaction matrix interestingly enough! Some of the largest traits are the other files in the folder.
+
+
 Limits to consider:
 
 - This has been a WIP for about a month, and is by no means the final model, just one I thought was compelling enough to show the results of
