@@ -53,6 +53,7 @@ Maybe you'll find this interesting!
 Dec 9th on the DNS #68 NA finals YFP upset C9 breaking their streak, interestingly, the model rates YFP's draft as having a 70% edge match 1 and 72% edge match 2, the largest edge seen out of all 585 organized matches, and the largest edge I've ever seen the model give in a DNS game in any patch!!
 
 Match 1:
+
 <img width="453" height="350" alt="image" src="https://github.com/user-attachments/assets/4cd5b48a-ec29-4509-9985-e77c70c2afaa" />
 
 Match 2:
