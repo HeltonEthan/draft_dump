@@ -43,8 +43,7 @@ Shaded band: the 90% range. Where it crosses zero the model cant tell the effect
 
 __The roles folder:__
 
-This folder has 3 network graphs called enemy, teammates_&_enemies, and teammates.png. These are similarity networks between character interactions. The similarity networks ultimately led to finding low rank decompositions of the hero interaction matrix interestingly enough! Some of the largest traits are the other files in the folder.
-
+This folder has 3 network graphs called enemy (how similar only the counter/enemy plot lines up with other characters), teammates_&_enemies (how similar both plots line up with other characters), and teammates.png (how similar only the synergy/teammate plot lines up with other characters). These are similarity networks between character interactions. (basically, characters are pulled closer together the closer their plots are to one another, and repelled the further apart they are.)
 
 __Limits to consider:__
 
