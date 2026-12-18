@@ -9,7 +9,7 @@ The model goes through every available ranked game this patch and is designed to
 
 __Accuracy on the ranked ladder:__
 
-Most recent test of model:
+Most recent test of model (just ignore the big table part of the image unless you know what it means, not super important to most):
 
 <img width="829" height="700" alt="image" src="https://github.com/user-attachments/assets/9a49c53c-371b-4087-9b40-a51330285195" />
 
