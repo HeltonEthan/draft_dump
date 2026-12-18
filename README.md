@@ -54,7 +54,7 @@ Dec 9th on the DNS #68 NA finals YFP upset C9 breaking their streak, interesting
 <img width="450" height="392" alt="image" src="https://github.com/user-attachments/assets/c2d7156e-96a6-4b79-a4f1-de6ac2982905" />
 <img width="440" height="391" alt="image" src="https://github.com/user-attachments/assets/4d84d23f-c368-4297-b8f3-e3d516952f3d" />
 
-  Another Interesting fact (VERY INTERESTING):
+  Another Interesting fact:
   
 HERO SYNERGIES DO NOT CHANGE WITH RANK (Observed synergies in brick ~= observed synergies asc+), WHEREAS HERO STRENGTH AND COUNTERS DO!! I suspect hero synergies have much MUCH less to do with specific abilities or playstyle and more so to do with how a character inherently influences game state, I believe this to also be the largest influencing factor of counters as well (*for the most part*, see look at paradox.png for funny graph)
 
