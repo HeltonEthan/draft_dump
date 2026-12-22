@@ -1,82 +1,131 @@
-__Overview:__
+# What a draft is worth in Deadlock
 
-**KEEP IN MIND:** This isn't by any means a fully technical detail of the model and numbers, just a general explanation of it and its results
+I measure how much every hero, duo and counter moves the chance of winning at the top level. The numbers come from **866,155 ranked matches** on the current patch, and I tested them on **537 games of Deadlock Night Shift teams** that the model never learned from.
 
-These numbers and results all come from my statistical model of deadlock drafts, fitted on ~650,000 ranked matches from the current patch (Nov 30 to Dec 17) and read at asc+. It measures how much every character, pair of teammates and each pair of matchups change the chance of winning. In 647 high elo scrims and tourney games, the draft edge the model predicted results at the same size it states (aka. the models predictions held up in the organized games).
+**The weaker team won 40% of the time when its draft was at least 10 points better, and 16% when it was at least 10 points worse.**
 
-The model goes through every available ranked game this patch and is designed to separate how much each win came from the players and how much from the characters. That covers every character on its own, every pair of teammates, and every character against one another. A character who is worth +5 points turns an even 50/50 game into a 55/45 game.
+![How often the weaker team won, by how good its draft was](charts/underdogs.png)
 
+- **Points** are points of win chance. +5 turns an even game into 55/45.
+- **Games of DNS teams** are 32 Deadlock Night Shift matches, plus the private games where at least four players from one DNS lineup were on the same side.
+- **The weaker team** is the one with the worse results in its other games and the lower ranks.
+- **±** is a 90% range.
 
-__Accuracy on the ranked ladder:__
+[Team picks](#where-team-drafts-and-the-numbers-disagree) · [Hero strength](#hero-strength) · [Counters](#counters) · [Duos](#duos) · [All 44 hero sheets](heroes/README.md) · [Replacements](#when-your-pick-is-gone) · [Souls](#when-a-better-draft-pays-off) · [YFP vs C9](#example-yfp-against-c9) · [Can you trust it?](#can-you-trust-it) · [Contact](#want-to-see-more)
 
-Most recent test of model (just ignore the big table part of the image unless you know what it means, not super important to most):
+## Where team drafts and the numbers disagree
 
-<img width="829" height="700" alt="image" src="https://github.com/user-attachments/assets/9a49c53c-371b-4087-9b40-a51330285195" />
+![Every hero by strength and by how often teams pick it](charts/team_picks.png)
 
+- **Strong, but rarely picked** (strength, share of games): Baba (+5.9, 12%), Vyper (+5.8, 6%), Victor (+3.7, 2%) and Graves (+3.2, 3%). Some of them may just be banned a lot, which the match data doesn't show.
+- **Weak, but picked a lot:** Pocket (−6.4, 41%), Mirage (−4.0, 44%), Mina (−3.6, 33%), Venator (−3.4, 68%) and Shiv (−2.6, 49%).
+- **No sign that team favorites are secretly better in team play.** The ten heroes teams pick most compared with ranked are Mirage, The Doorman, Rem, Lady Geist, Solomon, Paige, Warden, Abrams, Venator and Pocket. They won 50.9% of their games, and the model expected 49.3%.
+- **The same goes for Mina.** Her teams won 41 of 100 games (41.0%), and the model expected 41.7%.
+- **Better teams hardly draft better.** When one team was clearly stronger, it had the better draft 54% of the time.
 
-__Hero Strength at Asc+:__
+## Hero strength
 
-Dynamo is rated as the strongest hero and pocket as the weakest. **The strength column in the character_strength file that list the entire rosters strengths, is by default asc+**. +- is the 90% range. The strength file also has a column with a character's "as played" value, with the teammates and opponents it have actually had this patch (because there is most definitely a soft form of role queue, making other characters play each other more or less). It is within 2.5 points of strength on every character, so who a character is drafted with doesn't explain why its strong or weak. Strength was seen to be the largest contributing factor of an individual character, its not the only tho as synergy and counter effects add up over the 11 other characters in the draft.
+![Strength of all 44 heroes with ranges and pick rates](charts/strength.png)
 
+Strength is what a hero adds next to any teammates and against any enemies, when all players are equally good and have mastered their heroes. It isn't a win rate, because a win rate also depends on who plays the hero. Ranked pick rates are from Ascendant and up.
 
-__Pro and organized games:__
+## Counters
 
-In 647 high elo private lobbies this patch (scrims, league games, tourneys, dns matches), the models draft edge held at full size once the teams' rank gap was accounted for: 1.07 +- 0.22 times the stated edge.
-Games: every full private-lobby game from Nov 30 to Dec 17: 12 players, 12 different characters, 15+ min, and a recorded winner. 647 of them had at least 10/12 players ranked and averaged asc+ and 274 averaged eternus.
-Stronger teams usually drafted worse (according to the model), ~2.7 points worse per rank of gap. Organized teams also like to use a lot of characters the model rates as weak. Versus asc+ ranked, organized lobbies picked mirage 3x as often, and pocket, ven, paradox, and big blue about 1.5 to 1.8x as often. Seven, Vyper, and Haze are picked around half as often or less (don't have the ban data D:).
+These points come on top of both heroes' own strength.
 
-For example, mina:
+| Counter | Points | What changes most when they meet |
+| --- | ---: | --- |
+| **Paradox** over Vindicta | +3.0 ± 0.3 | Damage: Paradox +4%, Vindicta −5% |
+| **Vindicta** over Baba | +2.9 ± 0.4 | Damage: Vindicta +3%, Baba −4% |
+| **Rat King** over McGinnis | +2.7 ± 0.4 | Damage: Rat King +2%, McGinnis −6% |
+| **Paige** over Graves | +2.4 ± 0.3 | Damage: Paige +4%, Graves −4% |
+| **Seven** over McGinnis | +2.4 ± 0.4 | Damage: Seven +1%, McGinnis −5% |
+| **Baba** over Mo & Krill | +2.4 ± 0.4 | Damage: Baba +3%, Mo & Krill −3% |
+| **Baba** over Apollo | +2.4 ± 0.4 | Damage: Baba +4%, Apollo −4% |
+| **Vindicta** over Dynamo | +2.3 ± 0.3 | Damage: Vindicta +5%, Dynamo −1% |
+| **Abrams** over Haze | +2.3 ± 0.3 | Damage: Abrams +2%, Haze −4% |
+| **Haze** over Seven | +2.2 ± 0.3 | Damage: Haze +3%, Seven −2% |
 
-Mina won as often as the model expected in these lobbies. She won 113 of 225 games (50.2%), and the model expected about 48%. Her personal stats are among the best of any hero, but they didn't add wins beyond what the draft and the teams' ranks predicted.
+The last column shows how each hero's numbers differ from its usual ones when the two meet, in won and lost matches alike.
 
+## Duos
 
-__The hero charts in the character_interactions folder:__
+| Better together | Points | Worse together | Points |
+| --- | ---: | --- | ---: |
+| Paige + Silver | +2.0 ± 0.3 | Haze + Vyper | −2.9 ± 0.4 |
+| Drifter + Solomon | +1.9 ± 0.4 | Haze + Wraith | −2.7 ± 0.4 |
+| Silver + Solomon | +1.8 ± 0.4 | Paige + Solomon | −2.5 ± 0.4 |
+| Billy + Solomon | +1.7 ± 0.4 | Nurse Harrow + Rem | −2.4 ± 0.7 |
+| Haze + Solomon | +1.7 ± 0.4 | Abrams + Silver | −2.3 ± 0.4 |
+| Haze + Paige | +1.7 ± 0.3 | Nurse Harrow + Paige | −2.3 ± 0.5 |
+| Nurse Harrow + Vyper | +1.7 ± 0.4 | Billy + Silver | −2.2 ± 0.3 |
+| Drifter + Paige | +1.7 ± 0.3 | Haze + Venator | −2.1 ± 0.4 |
+| Seven + Silver | +1.5 ± 0.3 | Drifter + Silver | −2.0 ± 0.3 |
+| Billy + Paige | +1.5 ± 0.3 | Vyper + Wraith | −2.0 ± 0.4 |
 
-character_interactions have one picture per hero, at asc+:
+**Look up any hero:** the [hero sheets](heroes/README.md) show every teammate and every enemy, with ranges.
 
-Top: with each teammate. Points of win chance the pair adds beyond both characters' own strength, best to worst.
+## When your pick is gone
 
-Bottom: against each enemy. Points for the hero beyond both strengths, above zero, the hero wins the matchup.
+![Map of the heroes, with lines between heroes that are alike](charts/alike.png)
 
-Shaded band: the 90% range. Where it crosses zero the model cant tell the effect from nothing.
+Lines join heroes whose duos and counters look the same. If your pick is banned or taken, its neighbors fit the same teammates and fear the same enemies.
 
+## When a better draft pays off
 
-__The roles folder:__
+![Extra souls that come with a better draft, by minute](charts/souls.png)
 
-This folder has 3 network graphs called enemy (how similar only the counter/enemy plot lines up with other characters), teammates_&_enemies (how similar both plots line up with other characters), and teammates.png (how similar only the synergy/teammate plot lines up with other characters). These are similarity networks between character interactions. (basically, characters are pulled closer together the closer their plots are to one another, and repelled the further apart they are.)
+At 25 minutes, a draft that is 10 points better comes with 2,400 ± 2,000 more souls for the team. In lane it brings nothing. At 10 minutes, teams with the better draft are even slightly behind.
 
-__Limits to consider:__
+## Example: YFP against C9
 
-- This has been a WIP for about a month, and is by no means the final model, just one I thought was compelling enough to show the results of
-- Thin data at the top
-- Edges might be a little too large in top ranked games, have made efforts to fix this, and have made significant progress, however I still think its a little large and its still a WIP area
-- it only knows averages, not your players. It assumes everyone has mastered every hero. Someone's best character can be worth more to them than the average says.
-- Finished drafts only in pro games (limited ban data, and no set draft in ranked)
-- Pairs only. Looked for any signs of higher order interactions, found none, but cannot rule out small ones.
-- Only stuff in the repo for THIS PATCH (Nov 30 to Dec 16)
+On December 9, in the NA finals of DNS #68, YFP beat C9 with two very lopsided drafts. Between equally good teams, the model gives YFP 71% in the first of these matches and 72% (± 4) in the second. This is the second:
 
+| YFP | Brings | C9 | Brings |
+| --- | ---: | --- | ---: |
+| Dynamo | +8.0 | Lady Geist | +1.6 |
+| Seven | +7.4 | Abrams | +1.1 |
+| Warden | +1.3 | Rem | −0.3 |
+| Apollo | +0.6 | Paradox | −2.2 |
+| Silver | −0.1 | Mirage | −2.6 |
+| Holliday | −2.1 | Pocket | −6.5 |
 
-__Maybe you'll find this interesting__
+A hero brings its strength plus half of each of its duos and matchups. Add up both columns and the difference is about the edge of the draft.
 
-Dec 9th on the DNS #68 NA finals YFP upset C9 breaking their streak, interestingly, the model rates YFP's draft as having a 73% edge match 1 and 74% edge match 2, the largest edge seen out of all 585 organized matches, and the largest edge I've ever seen the model give in a DNS game in any patch!!
+One match proves nothing, so here is the bigger picture: across all 45 games of DNS teams with a draft edge of 20 points or more, the side with the better draft won 78%.
 
-**Match 1:**
+## Can you trust it?
 
-<img width="453" height="350" alt="image" src="https://github.com/user-attachments/assets/4cd5b48a-ec29-4509-9985-e77c70c2afaa" />
+| Tested on | Games | Side with the better draft won | The model said |
+| --- | ---: | ---: | ---: |
+| All games of DNS teams | 537 | 58.7% | 59.7% |
 
-**Match 2:**
+- **The edges are about the right size.** They were 1.08 ± 0.39 times as large as the model says, allowing for how strong both teams are. 1.00 would be exact.
+- **DNS matches alone are too few to judge.** In the 32 I have, the side with the better draft won 16, and the model expected 19.
+- **None of these games were used to build the model.** Each is scored with the finished model of its patch, which has also seen ranked matches that were played later.
 
-<img width="450" height="348" alt="image" src="https://github.com/user-attachments/assets/9be83110-79da-49f9-81dc-e696e02c1918" />
+### How it works
 
+One model looks at all matches at once and splits every result into players and heroes. It knows each player's rank, games on the hero, total games and recent form, so a hero doesn't look strong just because good players pick it. Duos and counters are learned from results and from what changes in the match, such as damage and souls, when two heroes meet.
 
-__Another Interesting fact:__
-  
-Hero synergies do not change meaningfully between ranks (Observed synergies in brick ~= observed synergies asc+), counters moderately change with rank (not much), and hero strength changes a lot with rank. I suspect hero synergies and counters have much MUCH less to do with specific abilities or playstyle and more so to do with how a character inherently influences game state. I believe this to also be the one largest influencing factors of strength as well (*for the most part*, see look at paradox.png for funny graph)
+### Where to be careful
 
+- **Ranked isn't team play.** The numbers are learned from ranked and tested on team games. There are too few team games to test strength (1.15 ± 1.11 times as large as stated on this patch) apart from duos and counters (−0.07 ± 1.43).
+- **Heroes a point apart are tied.** Only 20,713 of the ranked matches are Ascendant or higher, so each strength is only known to about ± 1.2 points.
+- **It doesn't know your players.** Someone's best hero can be worth more to them than the average says.
+- **Bans and pick order** aren't recorded in private games.
+- **Duos and counters are all there is, as far as I can see.** I searched for three-hero combos and found no sign of any. Hero strength changes a lot with rank. Letting duos and counters change with rank too didn't make the predictions better.
 
-__Notes:__
-  
-The project is in a separate repo, its private. There are more tools that the project has that are not showcased here, like a drafting tool that uses the same algorithms as chess engines to play a draft each pick/ban at a time. Testing was extremely rigorous and is what my computer spent most of the time doing (mid desktop so not that much compute rip) :D
+## Want to see more?
 
+The full tool is private. It can:
 
-Also, predictions based on aggregated win rates alone suck (some like 53% accuracy at high elo), and a model built around just aggregated win rate stats and aggregated win rate pairwise data was meh (capped at about 55% accuracy in high elo versus the every match model sitting at 60.1% for high elo *and basically perfect calibration*), and guessing was no shit... ~50% accuracy
+- go through a draft one ban and pick at a time and show what the model would pick or ban,
+- search the rest of a draft like a chess engine and show where it ends if both teams play it well,
+- give more info about why any two heroes might work together or counter each other.
+
+If you play for, coach or draft for a team and want to talk, message ethan32984 on discord.
+
+---
+
+Ranked matches from November 30 to December 22, 2026. Games of DNS teams since November 5, 2026, each scored with a model of its own patch. Match data from [deadlock-api.com](https://deadlock-api.com).
