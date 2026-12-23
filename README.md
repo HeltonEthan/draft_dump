@@ -71,6 +71,18 @@ The last column shows how each hero's numbers differ from its usual ones when th
 
 Lines join heroes whose duos and counters look the same. If your pick is banned or taken, its neighbors fit the same teammates and fear the same enemies.
 
+### Teammates only
+
+![Map of the heroes, with lines between heroes that fit the same teammates](charts/alike_teammates.png)
+
+Use this one to replace a hero in a lineup you have already started: neighbors work well and badly with the same teammates.
+
+### Enemies only
+
+![Map of the heroes, with lines between heroes that have the same matchups](charts/alike_enemies.png)
+
+Use this one when you picked the hero to answer the other team: neighbors are good and bad against the same enemies. A hero without a line has no close match. All three maps show only the closest matches.
+
 ## When a better draft pays off
 
 ![Extra souls that come with a better draft, by minute](charts/souls.png)
