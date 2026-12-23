@@ -112,7 +112,7 @@ One match proves nothing, so here is the bigger picture: across all 45 games of 
 | --- | ---: | ---: | ---: |
 | All games of DNS teams | 537 | 58.7% | 59.7% |
 
-- **The edges are about the right size.** They were 1.08 ± 0.39 times as large as the model says, allowing for how strong both teams are. 1.00 would be exact.
+- **The edges are about the right size.** They were 1.08 ± 0.39 times as large as the model says they'd be, allowing for how strong both teams are. 1.00 would be exact.
 - **DNS matches alone are too few to judge.** In the 32 I have, the side with the better draft won 16, and the model expected 19.
 - **None of these games were used to build the model.** Each is scored with the finished model of its patch, which has also seen ranked matches that were played later.
 
